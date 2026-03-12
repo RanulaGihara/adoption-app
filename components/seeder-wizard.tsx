@@ -8,6 +8,8 @@ import { StepBusinessModel } from "@/components/steps/step-business-model"
 import { StepIndustryPreset } from "@/components/steps/step-industry-preset"
 import { StepScenario } from "@/components/steps/step-scenario"
 import { StepReview } from "@/components/steps/step-review"
+import { WizardDebugPanel } from "@/components/debug/wizard-debug-panel"
+import { LiveGraphDebugPanel } from "@/components/debug/live-graph-debug-panel"
 import { Database } from "lucide-react"
 
 function CurrentStep() {
@@ -61,6 +63,8 @@ export function SeederWizard() {
       <main className="flex-1 overflow-y-auto px-6 py-8">
         <div className="mx-auto max-w-4xl">
           <CurrentStep />
+          <WizardDebugPanel />
+          <LiveGraphDebugPanel />
         </div>
       </main>
 
